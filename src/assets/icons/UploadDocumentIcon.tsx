@@ -1,0 +1,8 @@
+
+
+
+export function UploadDocumentIcon(props: React.SVGProps<SVGSVGElement>) {
+    return (
+        <svg {...props} xmlns="http://www.w3.org/2000/svg" version="1.1" width="512" height="512" x="0" y="0" viewBox="0 0 68 68"  ><g><path fill="#fcb910" d="M61.054 35.45v-16.5a3 3 0 0 0-3-3h-48a3 3 0 0 0-3 3v16.5z" opacity="1" data-original="#fcb910"></path><path fill="#e5e8f9" d="M13.903 36.28V8.407A3.368 3.368 0 0 1 17.26 5.05h33.58a3.358 3.358 0 0 1 3.358 3.358V36.28z" opacity="1" data-original="#e5e8f9"></path><path fill="#ffcc33" d="M2.424 27.265A2.003 2.003 0 0 1 4.4 24.95h13.42c.755 0 1.445.426 1.784 1.1l2.913 5.802a1.99 1.99 0 0 0 1.779 1.098h39.309a1.992 1.992 0 0 1 1.956 2.387c-.616 3.043-1.986 9.886-5.022 25.189a3.008 3.008 0 0 1-2.944 2.424H10.623a3 3 0 0 1-2.963-2.532L2.424 27.265z" opacity="1" data-original="#ffcc33"></path><path fill="#ff4848" d="M43.15 11.95h-18.2a.75.75 0 0 1 0-1.5h18.2a.75.75 0 0 1 0 1.5z" opacity="1" data-original="#ff4848"></path><path fill="#c5ceea" d="M47.413 16.957H20.689a.75.75 0 0 1 0-1.5h26.724a.75.75 0 0 1 0 1.5zM47.413 26.969H20.689a.75.75 0 0 1 0-1.5h26.724a.75.75 0 0 1 0 1.5zM47.413 21.963H20.689a.75.75 0 0 1 0-1.5h26.724a.75.75 0 0 1 0 1.5z" opacity="1" data-original="#c5ceea" ></path><path fill="#ff4848" d="m29.472 47.78 4.882-7.025a.86.86 0 0 1 1.412 0l4.873 7.026a.86.86 0 0 1-.707 1.35h-2.15v6.751a.86.86 0 0 1-.86.86h-3.734a.86.86 0 0 1-.86-.86v-6.751h-2.15a.86.86 0 0 1-.706-1.35z" opacity="1" data-original="#ff4848"></path><path fill="#ffffff" d="M8.853 43.814a.5.5 0 0 1-.493-.422L6.706 32.92a.5.5 0 1 1 .987-.156l1.654 10.473a.5.5 0 0 1-.494.578z" opacity="1" data-original="#ffffff"></path></g></svg>
+    );
+}

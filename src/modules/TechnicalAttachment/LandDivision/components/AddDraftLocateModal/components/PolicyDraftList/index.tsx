@@ -1,0 +1,58 @@
+import usePolicyDraftList from "./usePolicyDraftList"
+
+import ListLoader from "@/components/kit/ListLoader";
+import NoRecord from "@/components/kit/NoRecord";
+import { CheckIcon } from "lucide-react";
+import { Link, useLocation } from "react-router-dom";
+
+
+export default function Index({ setDraftId, draftId }: any) {
+    const { search } = useLocation();
+    const { loading, data } = usePolicyDraftList()
+    return <>
+
+
+        <hr className="mt-2" />
+        {loading && <div className="flex justify-center py-2">
+            <ListLoader />
+        </div>}
+        {!loading && data?.elements?.length === 0 && <NoRecord />}
+        <div className="px-2 mt-2 flex flex-col gap-2 pb-[100px]">
+            {!loading && data?.elements?.length > 0 &&
+                data.elements.map((item: any, index: number) => (<section key={index} className={`border bg-white relative flex flex-col gap-4 h-auto border-slate-100  p-4  rounded-2xl shadow-lg`}>
+                    <section className="flex flex-col gap-2 justify-start w-full">
+                        <section className="flex gap-1">
+                            <span className="font-light text-slate-500 text-sm">شماره بیمه نامه:</span>
+                            <span>{item.policyId}</span>
+                        </section>
+                        <section className="flex items-center gap-1">
+                            <span className="font-light text-slate-500 text-sm">مساحت به هکتار:</span>
+                            <span>{item.hectare}</span>
+                        </section>
+                        <section className="flex items-center gap-1">
+                            <span className="font-light text-slate-500 text-sm">توضیحات:</span>
+                            <span>{item.description}</span>
+                        </section>
+                    </section>
+                    <footer className="flex justify-between items-center w-full">
+                        {draftId == item.id ? <div className="flex items-center gap-2 border bg-blue-100 border-[#e9edff] text-blue-500 p-1 px-2 rounded-full">
+                            <span className="text-sm font-bold">انتخاب شده</span>
+                            <CheckIcon size={18} />
+                        </div> : <div></div>}
+                        <div className="flex gap-1">
+                            <Link to={`/technical-attachment/draft-location-on-map${search}&geoInWkt=${item.geoInWkt}&draftId=${item.id}&description=${item.description}`} className="border w-[80px] h-[30px] bg-orange-500 border-orange-500 shadow-md text-[12px] flex justify-center text-white items-center gap-2 rounded-full">
+                                ویرایش
+                            </Link>
+                            <button onClick={() => { setDraftId(item.id) }} className="border w-[80px] h-[30px] bg-green-500 border-green-500 shadow-md text-[12px] flex justify-center text-white items-center gap-2 rounded-full">
+                                انتخاب
+                            </button>
+                        </div>
+
+                    </footer>
+                </section>))
+            }
+        </div>
+
+
+    </>
+}

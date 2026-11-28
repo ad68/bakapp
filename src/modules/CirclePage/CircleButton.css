@@ -1,0 +1,43 @@
+/* .circle-button {
+  position: relative;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #ff4d4d, #cc0000);
+  box-shadow: 0 4px 8px rgba(255, 0, 0, 0.4);
+  cursor: pointer;
+  user-select: none;
+  touch-action: manipulation;
+  transition: transform 0.1s ease;
+}
+
+.circle-button:active {
+  transform: scale(0.95);
+}
+
+.progress-ring {
+  transform: rotate(-90deg);
+}
+
+.ring-bg {
+  fill: none;
+  stroke: #ffcccc;
+}
+
+.ring-progress {
+  fill: none;
+  stroke: #ffffff;
+  transition: stroke-dashoffset 0.05s linear;
+}
+
+.button-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+  pointer-events: none;
+}
+ */

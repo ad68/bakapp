@@ -1,0 +1,172 @@
+.camera-ui {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100%;
+    background: white;
+    padding-bottom: 10px;
+}
+
+/* ویدئو دوربین */
+.camera-ui video {
+    width: 100%;
+    height: 100%;
+}
+
+/* هدر بالا */
+.top-bar {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    padding: 0 20px;
+    box-sizing: border-box;
+    align-items: center;
+}
+
+.top-btn {
+    background: rgba(0, 0, 0, 0.55);
+    color: white;
+    padding: 10px 14px;
+    border-radius: 12px;
+    border: none;
+    font-size: 18px;
+    backdrop-filter: blur(8px);
+}
+
+.spacer {
+    flex: 1;
+}
+
+/* حالت‌ها Photo / Video */
+.modes {
+    position: absolute;
+    bottom: 160px;
+    width: 100%;
+    text-align: center;
+    font-size: 22px;
+    color: #aaa;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.modes span {
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+.modes .active {
+    color: white;
+    font-weight: bold;
+    border-bottom: 2px solid white;
+}
+
+.bottom-bar {
+    position: absolute;
+    bottom: 70px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.shoot-btn {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: white;
+    border: 6px solid rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.shoot-btn:active {
+    transform: scale(0.93);
+}
+
+.switch-btn {
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-size: 24px;
+    padding: 16px;
+    border: none;
+    border-radius: 50%;
+    backdrop-filter: blur(5px);
+    cursor: pointer;
+}
+
+.thumb {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #222;
+    border: 2px solid white;
+}
+
+.thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.preview-container {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.95);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: fadeIn 0.2s ease;
+}
+
+.preview-image {
+    max-width: 95%;
+    max-height: 95%;
+    border-radius: 12px;
+    object-fit: contain;
+}
+
+.close-preview {
+    position: absolute;
+    top: 30px;
+    right: 20px;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+    font-weight: bold;
+    user-select: none;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+/* safe-area برای iPhone */
+@supports (padding-bottom: env(safe-area-inset-bottom)) {
+    .bottom-bar {
+        bottom: calc(env(safe-area-inset-bottom) + 20px);
+    }
+}
+.download-btn {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    color: black;
+    padding: 12px 22px;
+    font-size: 18px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    z-index: 10000;
+    font-weight: bold;
+}
